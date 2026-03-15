@@ -1,0 +1,252 @@
+.dashboard-layout{
+display:grid;
+grid-template-columns:250px 1fr;
+min-height:100vh;
+}
+
+
+
+.sidebar{
+background:#1e293b;
+color:white;
+padding:20px;
+display:flex;
+flex-direction:column;
+height:100vh;
+}
+
+.logo{
+text-align:center;
+margin-bottom:30px;
+font-weight:bold;
+}
+
+.menu{
+list-style:none;
+padding:0;
+display:flex;
+flex-direction:column;
+height:100%;
+}
+.logout-item{
+margin-top:auto;
+}
+
+.menu li{
+margin-bottom:10px;
+}
+
+.menu li a{
+display:flex;
+align-items:center;
+gap:10px;
+padding:12px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+transition:0.3s;
+}
+
+.menu li a:hover{
+background:#334155;
+transform:translateX(5px);
+}
+
+.menu li.active a{
+background:#3b82f6;
+}
+
+.icon{
+font-size:18px;
+}
+
+
+
+.logout-btn{
+width:100%;
+border:none;
+padding:12px;
+background:#ef4444;
+color:white;
+border-radius:6px;
+display:flex;
+align-items:center;
+gap:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.logout-btn:hover{
+background:#dc2626;
+}
+
+
+
+.content{
+background:#f1f5f9;
+}
+.logo-item{
+    margin-top: auto;
+}
+
+
+.customer-card{
+border-radius:12px;
+}
+
+.customer-table{
+margin-bottom:0;
+}
+
+.customer-table thead{
+background:#f1f5f9;
+}
+
+.customer-table th{
+font-weight:600;
+padding:14px;
+}
+
+.customer-table td{
+vertical-align:middle;
+padding:14px;
+}
+
+.customer-table tbody tr{
+transition:0.2s;
+}
+
+.customer-table tbody tr:hover{
+background:#f8fafc;
+}
+
+.customer-info{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.avatar{
+width:35px;
+height:35px;
+border-radius:50%;
+background:#3b82f6;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.action-btn{
+border-radius:6px;
+padding:6px 10px;
+}
+
+.customer-card{
+border:none;
+border-radius:12px;
+background:linear-gradient(135deg,#f8fafc,#eef2ff);
+padding:10px;
+}
+
+.customer-table{
+border-collapse:separate;
+border-spacing:0 10px;
+width:100%;
+}
+
+.customer-table thead{
+background:linear-gradient(90deg,#4f46e5,#6366f1);
+color:white;
+}
+
+.customer-table th{
+padding:14px;
+font-weight:600;
+border:none;
+}
+
+
+.customer-table td{
+padding:16px;
+border:none;
+background:white;
+}
+
+.customer-table tbody tr:nth-child(even) td{
+background:#f1f5f9;
+}
+
+.customer-table tbody tr:nth-child(odd) td{
+background:#ffffff;
+}
+
+
+.customer-table tbody tr:hover td{
+background:linear-gradient(90deg,#e0e7ff,#f0f9ff);
+transform:scale(1.01);
+transition:all 0.2s ease;
+}
+
+
+.customer-info{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+
+.avatar{
+width:38px;
+height:38px;
+border-radius:50%;
+background:linear-gradient(135deg,#6366f1,#3b82f6);
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+
+.action-btn{
+border:none;
+border-radius:6px;
+padding:7px 10px;
+transition:0.2s;
+}
+
+.action-btn:hover{
+transform:scale(1.05);
+}
+
+
+@media(max-width:768px){
+
+.dashboard-layout{
+grid-template-columns:80px 1fr;
+}
+
+.logo{
+display:none;
+}
+
+.menu li a{
+justify-content:center;
+padding:16px;
+}
+
+.menu li a span{
+display:none;
+}
+
+.logout-btn span{
+display:none;
+}
+
+.icon{
+font-size:24px;
+}
+
+}
